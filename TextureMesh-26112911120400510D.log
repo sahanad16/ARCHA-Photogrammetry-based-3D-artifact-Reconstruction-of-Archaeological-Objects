@@ -1,0 +1,40 @@
+11:12:04 [App     ] OpenMVS x64 v2.4.0
+11:12:04 [App     ] Build date: Jan 20 2026, 00:13:37
+11:12:04 [App     ] CPU: 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz (8 cores)
+11:12:04 [App     ] RAM: 7.79GB Physical Memory 128.00TB Virtual Memory
+11:12:04 [App     ] OS: Windows 11+ x64
+11:12:04 [App     ] Disk: 20.66GB (146.48GB) space
+11:12:04 [App     ] SSE & AVX compatible CPU & OS detected
+11:12:04 [App     ] Command line: TextureMesh .\outputs\openmvs_df40d3a8e5\scene_dense.mvs -m .\outputs\openmvs_df40d3a8e5\scene_dense_mesh_refined.ply -o .\outputs\openmvs_df40d3a8e5\artifact_textured_test.glb --export-type glb --resolution-level 0 --outlier-threshold 0 --virtual-face-images 3 --global-seam-leveling 1 --local-seam-leveling 1 --max-texture-size 4096
+11:12:04 [Scene   ] Camera model loaded: platform 0; camera  0; f 1.457x1.457; poses 40
+11:12:04 [Scene   ] Scene loaded in interface format from 'scene_dense.mvs' (25ms):
+	40 images (40 calibrated) with a total of 10.08 MPixels (0.25 MPixels/image)
+	4077 points, 0 vertices, 0 faces
+11:12:04 [Mesh    ] Mesh 'scene_dense_mesh_refined.ply' loaded: 41461 vertices, 82922 faces (43ms)
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0005_sketchfab_collection_1_CAM1_1.0012.png'
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0015_sketchfab_collection_1_CAM1_1.0061.png'
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0000_sketchfab_collection_1_CAM1_1.0001_-_Copy_-_Copy.png'
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0020_sketchfab_collection_1_CAM1_1.0072.png'
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0010_sketchfab_collection_1_CAM1_1.0050.png'
+11:12:05 [App     ] error: failed loading image header
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0030_sketchfab_collection_1_CAM2_1.0030.png'
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0025_sketchfab_collection_1_CAM2_1.0017.png'
+11:12:05 [App     ] error: failed reloading image 'C:/Users/Shiva/OneDrive/Desktop/Archaeology_Heritage/dense/images/0035_sketchfab_collection_1_CAM2_1.0072.png'
+11:12:05 [App     ] MEMORYINFO: {
+11:12:05 [App     ] 	PageFaultCount 4874
+11:12:05 [App     ] 	PeakWorkingSetSize 17.04MB
+11:12:05 [App     ] 	WorkingSetSize 8.96MB
+11:12:05 [App     ] 	QuotaPeakPagedPoolUsage 90.88KB
+11:12:05 [App     ] 	QuotaPagedPoolUsage 90.88KB
+11:12:05 [App     ] 	QuotaPeakNonPagedPoolUsage 15.80KB
+11:12:05 [App     ] 	QuotaNonPagedPoolUsage 15.55KB
+11:12:05 [App     ] 	PagefileUsage 3.45MB
+11:12:05 [App     ] 	PeakPagefileUsage 11.57MB
+11:12:05 [App     ] } ENDINFO
